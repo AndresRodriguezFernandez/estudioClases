@@ -1,3 +1,4 @@
 23/11/2026  -   Se estudió teoria de Hibernate
 24/11/2026  -   Se estudió teoria de Hibernate 2
 30/11/2026  -   Se estudió teoria de Hibernate 3    +   teoría en libro de Hibernate
+1/12/2026   -   Se termino de estudiar la teoria de Hibernate
