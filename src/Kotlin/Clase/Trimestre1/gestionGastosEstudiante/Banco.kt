@@ -1,4 +1,6 @@
-package Kotlin.Clase.gestionGastosEstudiante
+package Kotlin.Clase.Trimestre1.gestionGastosEstudiante
+
+import kotlin.collections.iterator
 
 class Banco(){
     var saldo = 0.0

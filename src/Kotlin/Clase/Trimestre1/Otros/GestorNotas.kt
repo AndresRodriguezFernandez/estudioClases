@@ -1,4 +1,4 @@
-package Kotlin.Clase.Otros
+package Kotlin.Clase.Trimestre1.Otros
 
 import kotlin.collections.iterator
 

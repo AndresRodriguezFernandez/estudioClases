@@ -1,4 +1,4 @@
-package Kotlin.Clase.reservasHotel
+package Kotlin.Clase.Trimestre1.reservasHotel
 
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter

@@ -1,4 +1,4 @@
-package Kotlin.Clase.fechas.basico
+package Kotlin.Clase.Trimestre1.basico
 
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter

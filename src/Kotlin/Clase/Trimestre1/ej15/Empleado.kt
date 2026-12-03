@@ -1,4 +1,4 @@
-package Kotlin.Clase.ej15
+package Kotlin.Clase.Trimestre1.ej15
 
 open class Empleado (var nombre:String, var sueldoBase:Double){
     open fun calcularSueldo(): Double {

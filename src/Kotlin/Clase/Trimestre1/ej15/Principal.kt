@@ -1,4 +1,4 @@
-package Kotlin.Clase.ej15
+package Kotlin.Clase.Trimestre1.ej15
 
 fun main(){
     var empleados = listOf<Empleado>(

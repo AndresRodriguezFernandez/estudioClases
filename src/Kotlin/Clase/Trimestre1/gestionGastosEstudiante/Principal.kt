@@ -1,4 +1,4 @@
-package Kotlin.Clase.gestionGastosEstudiante
+package Kotlin.Clase.Trimestre1.gestionGastosEstudiante
 
 fun main(){
     var banco = Banco()
