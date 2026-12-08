@@ -1,1 +1,2 @@
 7/12/2026   -   Se acabó la Tarea VI.2 del proyecto intermodular para la empresa privada
+8/12/2026   -   Se creó la base de datos para la tarea de ADT
