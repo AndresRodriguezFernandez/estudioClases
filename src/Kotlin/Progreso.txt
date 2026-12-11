@@ -1,0 +1,1 @@
+11/12/2026  -  Se hizo un proyecto entero en Android Studio (app completa y funcional) de un contador de personas por ciudad con botones (+/-)
