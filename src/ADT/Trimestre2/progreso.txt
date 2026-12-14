@@ -3,3 +3,4 @@
 30/11/2026  -   Se estudió teoria de Hibernate 3    +   teoría en libro de Hibernate
 1/12/2026   -   Se termino de estudiar la teoria de Hibernate
 12/12/20262 -   Se estudió la práctica de cara al examen en eclipse de Jpa e Hibernate
+14/12/2026  -   Se estudió la práctica de cara al examen en eclipse de Jpa
