@@ -4,3 +4,4 @@
 1/12/2026   -   Se termino de estudiar la teoria de Hibernate
 12/12/20262 -   Se estudió la práctica de cara al examen en eclipse de Jpa e Hibernate
 14/12/2026  -   Se estudió la práctica de cara al examen en eclipse de Jpa
+15/12/2026  -   Se estudió/repasó las relaciones de cardinalidad y modelos ER de cara al examen de acceso a datos
