@@ -6,3 +6,4 @@
 14/12/2026  -   Se estudió la práctica de cara al examen en eclipse de Jpa
 15/12/2026  -   Se estudió/repasó las relaciones de cardinalidad y modelos ER de cara al examen de acceso a datos
 16/12/2026  -   Se estudió/repasó las relaciones de cardinalidad y modelos ER, paso a tablas e implementación en sql developer y java de cara al examen de acceso a datos
+17/12/2026  -   Se estudió, repasó y se hicieron ejercicios de cardinalidad, jpa, modelos relaciones y demás temario del examen de acceos a datos.
